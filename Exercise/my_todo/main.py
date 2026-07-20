@@ -3,7 +3,7 @@ from fastapi import FastAPI
 from pydantic import BaseModel
 from typing import Optional, List
 from database import engine, AsyncSessionLocal, get_db, Base, TodoDB
-
+from sqlalchemy.ext.asyncio import AsyncSession
 from fastapi import HTTPException
 app = FastAPI()
 
